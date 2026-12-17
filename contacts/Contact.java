@@ -1,14 +1,19 @@
-//package DS.Saraha-modified-ds-java.contacts;
+package contacts;
 
-public class contact {
+public class Contact {
     private int id;
     private String username;
     private int messageCount;
 
-    public contact(int id, String username){
+    public Contact(int id, String username){
         this.id = id;
         this.username = username;
         this.messageCount = 0;
+    }
+    public Contact(int id, String username, int messageCount){
+        this.id = id;
+        this.username = username;
+        this.messageCount = messageCount;
     }
 
     public int getID()

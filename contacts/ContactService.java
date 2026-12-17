@@ -1,4 +1,4 @@
-//package DS.Saraha-modified-ds-java.contacts;
+package contacts;
 import java.util.*;
 
 public class ContactService {
@@ -52,7 +52,7 @@ public class ContactService {
 
         ArrayList<Contact> list = new ArrayList<>(contacts.values());
         list.sort((a, b) -> b.getMessageCount() - a.getMessageCount());
-        
+
         for (Contact c : list)
         {
             System.out.println(c);
