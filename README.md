@@ -102,17 +102,17 @@ A quick look at the Swing interface.
       <sub><b>Sign In</b> — split-card login with an animated Sign In / Create Account toggle</sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/overview.png" alt="Overview dashboard" width="100%"><br>
+      <img src="screenshots/Overview.png" alt="Overview dashboard" width="100%"><br>
       <sub><b>Overview</b> — greeting banner, KPI cards, and recent sent messages</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/send-message.png" alt="Send Message page" width="100%"><br>
+      <img src="screenshots/SendMessage.png" alt="Send Message page" width="100%"><br>
       <sub><b>Send Message</b> — composer with receiver ID, live character count, and <code>Ctrl + Enter</code> shortcut</sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/contacts.png" alt="Contacts page" width="100%"><br>
+      <img src="screenshots/Contacts.png" alt="Contacts page" width="100%"><br>
       <sub><b>Contacts</b> — add, search, and rank contacts by messages exchanged</sub>
     </td>
   </tr>
