@@ -1,32 +1,43 @@
 package contacts;
 
+// ===== Main test of PERSON 2: Contacts & Search/Sort =====
 public class MainTest {
     public static void main(String[] args) {
-        ContactService service = new ContactService();
+        ContactService contacts = new ContactService();
 
-        // Test adding contacts
+        System.out.println("===== 7. Sorted contacts (no contacts yet) =====");
+        contacts.displaySortedContacts();
 
-        service.addContact(1, "Alaa", 15);
-        service.addContact(2, "Hager", 8);
-        service.addContact(3, "Manar", 23);
-        service.addContact(4, "Aya", 4);
-        
-        // Duplicate ID test
+        System.out.println("\n===== 2. Add contact =====");
+        contacts.addContact("1", "Alaa", 15);
+        contacts.addContact("2", "Hager", 8);
+        contacts.addContact("3", "Manar", 23);
+        contacts.addContact("4", "Aya", 4);
+        contacts.addContact("5", "Sara", 0);      // no messages -> invalid
+        contacts.addContact("1", "Alaa", 10);     // duplicate ID -> invalid
 
-        service.addContact(1, "Alaa", 10);
-        service.displaySortedContacts();
+        System.out.println("\n===== 7. Contacts sorted by number of messages =====");
+        contacts.displaySortedContacts();
 
-        // Test searching for contacts
+        System.out.println("\n===== 6. Search contact =====");
+        contacts.searchContact("2");
+        contacts.searchContact("10");             // NOT FOUND
 
-        service.searchContact(2);
-        service.searchContact(10);
+        System.out.println("\n===== 3. Remove contact =====");
+        contacts.removeContact("3");
+        contacts.removeContact("10");             // NOT FOUND
+        contacts.displaySortedContacts();
 
-        // Test removing contacts
-        service.removeContact(3);
-        service.removeContact(10);
-        service.displaySortedContacts();
-
-
-
+        System.out.println("\n===== Message counts change the order =====");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");
+        contacts.increaseMessageCount("4");       // Aya: 4 -> 12
+        contacts.decreaseMessageCount("1");       // Alaa: 15 -> 14
+        contacts.displaySortedContacts();
     }
 }
