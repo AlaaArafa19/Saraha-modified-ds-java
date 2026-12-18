@@ -98,7 +98,7 @@ A quick look at the Swing interface.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/signin.png" alt="Sign In screen" width="100%"><br>
+      <img src="screenshots/Signin.png" alt="Sign In screen" width="100%"><br>
       <sub><b>Sign In</b> — split-card login with an animated Sign In / Create Account toggle</sub>
     </td>
     <td align="center" width="50%">
