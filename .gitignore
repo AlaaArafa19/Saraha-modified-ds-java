@@ -1,3 +1,4 @@
 *.class
 users_data.txt
 saraha_state.txt
+.vscode/
